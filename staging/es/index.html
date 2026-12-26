@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <base href="../" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="canonical" href="https://terrenoclub.es/es/" />
+  <link rel="alternate" hreflang="en" href="https://terrenoclub.es/" />
+  <link rel="alternate" hreflang="es" href="https://terrenoclub.es/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://terrenoclub.es/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terreno Club — Juega. Relájate. Conecta.</title>
+  <meta name="description" content="Descubre Terreno Club, un club social en El Terreno que combina deporte, gastronomía y bienestar." />
+  <!-- Favicons and app icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#000000">
+  <link rel="manifest" href="/images/site.webmanifest">
+
+  <!-- Windows tiles -->
+  <meta name="msapplication-TileColor" content="#2b5797">
+  <meta name="msapplication-config" content="/images/browserconfig.xml">
+
+  <!-- Theme colors -->
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+
+  <!-- Social meta (optional) -->
+  <meta property="og:title" content="Terreno Club">
+  <meta property="og:description" content="Descubre Terreno Club: un espacio creativo y moderno.">
+  <meta property="og:image" content="/images/android-chrome-512x512.png">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <style>
+    main section .feature-layout {
+      margin-inline: auto;
+      max-width: min(100%, 1080px);
+      justify-content: center;
+    }
+
+    @media (min-width: 768px) {
+      main section .feature-layout {
+        align-items: flex-start;
+      }
+    }
+
+    main section .feature-text h3 {
+      margin: 0;
+      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-align: center;
+      width: 100%;
+    }
+    .about-extra-media > img,
+    .padel-extra-media > img {
+      height: clamp(320px, 80vh, 960px);
+    }
+  </style>
+  <script src="assets/js/layout.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="has-drawer hero-logo-hidden" data-page="home">
+  <div data-include="partials/header-drawer.html"></div>
+
+  <main>
+    <section id="presentacion">
+      <figure class="section-media">
+        <img src="images/aerea.jpeg" alt="Vista aérea de Terreno Club" loading="eager" data-i18n-attr="alt:home.media.heroAlt">
+        <div class="title-graphic">
+          <div class="hero-heading" data-scroll-animate>
+            <img class="hero-logo" src="images/hero-logo.svg" alt="Terreno Club" loading="eager">
+            <p data-i18n="home.hero.tagline">Vive un club donde bienestar, actividad y estilo de vida se encuentran.</p>
+            <div class="hero-cta-group">
+              <a class="cta-button cta-button--primary-inverted hero-cta" href="es/#membership" data-home-link data-i18n="home.hero.ctaMembership">Hazte socio</a>
+              <button class="cta-button cta-button--primary hero-cta" type="button" aria-haspopup="dialog" data-booking-open data-i18n="home.hero.ctaBookTable">Reservar mesa</button>
+            </div>
+          </div>
+        </div>
+      </figure>
+      <div class="content-wrap">
+        <div class="content-block feature-block" data-scroll-animate id="about">
+          <h2 class="visually-hidden">About</h2>
+          <img class="feature-title" src="titles_images/titles_about_es.svg" alt="Gráfico de membresías de Terreno Club" data-scroll-animate data-i18n-attr="alt:home.media.aboutGraphicAlt; src:home.media.aboutGraphicSrc">
+          <div class="feature-layout">
+            <div class="feature-media" data-scroll-animate>
+              <img src="images/about-left.png" alt="Lobby interior de Terreno Club" data-i18n-attr="alt:home.media.aboutInteriorAlt">
+            </div>
+            <div class="feature-text" data-scroll-animate>
+              <p data-i18n="home.about.paragraph1">Bienvenido a Terreno Club, un refugio privado en el corazón del histórico barrio de El Terreno en Palma. Pensado para quienes valoran el equilibrio entre deporte, descanso y una vida social refinada, Terreno Club ofrece un escenario exclusivo donde la elegancia mediterránea se encuentra con el confort contemporáneo.</p>
+              <p data-i18n="home.about.paragraph2">Las personas socias disfrutan de pistas de pádel, una animada terraza junto a la piscina y un restaurante que combina sofisticación con una naturalidad relajada. Ya sea para un partido temprano o un almuerzo pausado, Terreno Club te invita a bajar el ritmo y saborear los mejores momentos de la vida.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="section-media about-extra-media" data-scroll-animate aria-hidden="true">
+        <img src="images/big-about.jpg" alt="Terreno Club members relaxing together outdoors" loading="lazy">
+      </figure>
+    </section>
+    <section id="padel">
+      <div class="content-wrap">
+        <div class="content-block feature-block" data-scroll-animate>
+          <h2 class="visually-hidden">Padel</h2>
+          <img class="feature-title" src="titles_images/titles_padel_es.svg" alt="Gráfico de título de la sección Pádel" data-scroll-animate data-i18n-attr="alt:home.media.padelGraphicAlt; src:home.media.padelGraphicSrc">
+          <div class="feature-layout">
+            <div class="feature-media" data-scroll-animate>
+              <img src="images/padel-left.png" alt="Personas jugando pádel en Terreno Club" data-i18n-attr="alt:home.media.padelActionAlt">
+            </div>
+            <div class="feature-text" data-scroll-animate>
+              <p data-i18n="home.padel.paragraph1">Disfruta de tres pistas de pádel premium diseñadas para jugar en dobles en un entorno luminoso al aire libre. Juega partidos con amistades o participa en partidas comunitarias mientras disfrutas del ambiente del club.</p>
+              <p data-i18n="home.padel.paragraph2" data-i18n-mode="html">Las personas socias también pueden reservar clases privadas o grupales con nuestro equipo profesional para recibir orientación personalizada y desarrollar sus habilidades. Para reservar una clase, escribe a <a href="mailto:padel@terrenoclub.es">padel@terrenoclub.es</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="section-media padel-extra-media" data-scroll-animate aria-hidden="true">
+        <img src="images/big-padel.png" alt="Padel courts at Terreno Club with players on court" loading="lazy">
+      </figure>
+    </section>
+    <section id="food">
+      <div class="content-wrap">
+        <div class="content-block feature-block" data-scroll-animate>
+          <h2 class="visually-hidden">Food</h2>
+          <img class="feature-title" src="titles_images/titles_food_es.svg" alt="Gráfico de título de la sección Restaurante" data-scroll-animate data-i18n-attr="alt:home.media.foodGraphicAlt; src:home.media.foodGraphicSrc">
+          <div class="feature-layout">
+            <div class="feature-media" data-scroll-animate>
+              <img src="images/food-left.jpg" alt="Terraza del club al atardecer" data-i18n-attr="alt:home.media.foodDetailAlt">
+            </div>
+            <div class="feature-text" data-scroll-animate>
+              <p data-i18n="home.food.paragraph1">Abierto al público, nuestro restaurante ofrece platos elaborados con producto local, además de cócteles, smoothies y café de especialidad.</p>
+              <p data-i18n="home.food.paragraph2">Los fines de semana y festivos servimos un brunch especial.</p>
+              <p data-i18n="home.food.hours" data-i18n-mode="html"><strong>Horario del restaurante</strong><br>Lun–Vie · 9:30–17:00<br>Sáb–Dom · 9:30–16:00<br>Cerrado algunos festivos</p>
+              <p data-i18n="home.food.paragraph3">A lo largo del año organizamos eventos únicos para disfrutar en comunidad.</p>
+              <div class="cta-actions">
+                <div class="cta-menu-row">
+                <a
+                  class="cta-button cta-button--secondary"
+                  href="assets/TERRENO-CLUB-menu-week.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Abrir el menú de entre semana en una nueva pestaña"
+                  data-i18n-attr="aria-label:home.food.menuWeekCtaAria"
+                >
+                  <span data-i18n="home.food.menuWeekCtaLabel">Menú entre semana</span>
+                </a>
+                <a
+                  class="cta-button cta-button--secondary"
+                  href="assets/TERRENO-CLUB-menu-weekend.pdf"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Abrir el menú de brunch de fin de semana en una nueva pestaña"
+                  data-i18n-attr="aria-label:home.food.menuWeekendCtaAria"
+                >
+                  <span data-i18n="home.food.menuWeekendCtaLabel">Brunch fin de semana</span>
+                </a>
+                </div>
+                <button
+                  class="cta-button cta-button--primary"
+                  type="button"
+                  aria-haspopup="dialog"
+                  data-booking-open
+                  data-i18n="home.food.bookTableCta"
+                >Reservar mesa</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="section-media about-extra-media" data-scroll-animate aria-hidden="true">
+        <img src="images/big-food.png" alt="Terreno Club food" loading="lazy">
+      </figure>
+    </section>
+    <section id="pool">
+      <div class="content-wrap">
+        <div class="content-block feature-block" data-scroll-animate>
+          <h2 class="visually-hidden">Pool</h2>
+          <img class="feature-title" src="titles_images/titles_pool_es.svg" alt="Gráfico de título de la sección Piscina" data-scroll-animate data-i18n-attr="alt:home.media.swimGraphicAlt; src:home.media.swimGraphicSrc">
+          <div class="feature-layout">
+            <div class="feature-media" data-scroll-animate>
+              <img src="images/swim-left.png" alt="Personas relajándose junto a la piscina exterior" loading="lazy" data-i18n-attr="alt:home.media.swimRelaxAlt">
+            </div>
+            <div class="feature-text" data-scroll-animate>
+              <p data-i18n="home.swim.paragraph1">Sumérgete en nuestra piscina climatizada al aire libre, rodeada de vegetación mediterránea y zonas de descanso diseñadas para desconectar del ritmo urbano.</p>
+              <p data-i18n="home.swim.paragraph2">Relájate en las hamacas y daybeds del solárium mientras disfrutas del servicio de bebidas y snacks saludables del club.</p>
+              <p data-i18n="home.swim.paragraph3">Completa la experiencia con duchas exteriores, toallas frescas y un ambiente sereno pensado para recuperar energía a cualquier hora del día.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="section-media about-extra-media" data-scroll-animate aria-hidden="true">
+        <img src="images/big-pool.png" alt="Terreno Club pool" loading="lazy">
+      </figure>
+    </section>
+    <section id="wellness">
+      <div class="content-wrap">
+        <div class="content-block feature-block" data-scroll-animate>
+          <h2 class="visually-hidden" data-i18n="home.wellness.heading">Bienestar</h2>
+          <img class="feature-title" src="titles_images/titles_wellness_es.svg" alt="Gráfico de título de la sección Bienestar" data-scroll-animate data-i18n-attr="alt:home.media.wellnessGraphicAlt; src:home.media.wellnessGraphicSrc">
+          <div class="feature-layout">
+            <div class="feature-media" data-scroll-animate>
+              <img src="images/wellness-left.jpg" alt="Sauna exterior rodeada de vegetación del jardín" loading="lazy" data-i18n-attr="alt:home.media.wellnessSaunaAlt">
+            </div>
+            <div class="feature-text" data-scroll-animate>
+              <p data-i18n="home.wellness.paragraph1">Recupera cuerpo y mente en nuestra sauna y la bañera de agua fría, rodeadas de la vegetación del jardín para disfrutar del clásico contraste entre calor y frío.</p>
+              <p data-i18n="home.wellness.paragraph2">Bajo las pistas de pádel, nuestro gimnasio al aire libre está equipado para entrenamiento de fuerza y funcional a cualquier hora del día.</p>
+              <p><strong data-i18n="home.wellness.included">El gimnasio, la sauna y la bañera de agua fría están incluidos en todas las membresías.</strong></p>
+              <p data-i18n="home.wellness.paragraph3" data-i18n-mode="html">Apúntate a nuestras clases semanales de yoga y fitness, o <a href="https://api.whatsapp.com/send/?phone=34614927700&amp;text=Hello+PADEL+LAB%21+I+would+like+to+book+a+session+at+Terreno+Club&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">reserva</a> un masaje para completar tu recuperación.</p>
+            </div>
+          </div>
+          <div class="feature-layout feature-layout--reverse">
+            <div class="feature-media" data-scroll-animate>
+              <img src="images/wellness-physio.jpg" alt="Sala de tratamiento del estudio de fisioterapia Padel Lab" loading="lazy" data-i18n-attr="alt:home.media.wellnessPhysioAlt">
+            </div>
+            <div class="feature-text" data-scroll-animate>
+              <p data-i18n="home.wellness.paragraph4">Nuestro estudio de fisioterapia deportiva en el club está especializado en pádel. Ofrece valoración y tratamiento de lesiones, masaje deportivo y programas de fuerza y acondicionamiento, combinando terapia manual con entrenamiento específico para que sigas jugando a tu mejor nivel.</p>
+              <div class="cta-actions">
+                <a
+                  class="cta-button cta-button--primary"
+                  href="https://api.whatsapp.com/send/?phone=34614927700&amp;text=Hello+PADEL+LAB%21+I+would+like+to+book+a+session+at+Terreno+Club&amp;type=phone_number&amp;app_absent=0"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="home.wellness.physioCta"
+                >Reserva una sesión</a>
+                <a
+                  class="cta-button cta-button--secondary"
+                  href="https://www.padel-lab.es/?utm_source=terrenoclub&amp;utm_medium=referral&amp;utm_campaign=wellness"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Abrir la web del estudio de fisioterapia en una nueva pestaña"
+                  data-i18n-attr="aria-label:home.wellness.physioMoreAria"
+                >
+                  <span data-i18n="home.wellness.physioMoreCta">Más información</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="membership">
+      <div class="content-wrap">
+        <div class="content-block feature-block" data-scroll-animate>
+          <h2 class="visually-hidden" data-i18n="home.membership.headingShort">Membresías</h2>
+          <img class="feature-title" src="titles_images/titles_membership_es.svg" alt="Gráfico de título de la sección Membresía" data-scroll-animate data-i18n-attr="alt:home.media.membershipGraphicAlt; src:home.media.membershipGraphicSrc">
+          <div class="membership-intro" data-scroll-animate>
+            <p data-i18n="home.membership.paragraph1">Descubre un lugar donde el bienestar, el ocio y la conexión fluyen de forma natural.</p>
+          </div>
+          <div class="membership-plans" data-scroll-animate>
+            <div class="plan-card">
+              <h4 data-i18n="home.membership.plans.yearly.title">Membresía anual, pago anual</h4>
+              <p class="plan-price" data-i18n="home.membership.plans.yearly.price">1.290 €/año</p>
+              <p data-i18n="home.membership.plans.yearly.detail">Un único pago por todo el año.</p>
+            </div>
+            <div class="plan-card">
+              <h4 data-i18n="home.membership.plans.monthly.title">Membresía anual, pago mensual</h4>
+              <p class="plan-price" data-i18n="home.membership.plans.monthly.price">120 €/mes</p>
+              <p data-i18n="home.membership.plans.monthly.detail">Contrato de 12 meses, pagado en cuotas mensuales (1.440 € en total). Si te das de baja antes, pagas 60 € por cada mes restante.</p>
+            </div>
+            <div class="plan-card">
+              <h4 data-i18n="home.membership.plans.flexible.title">Membresía mensual</h4>
+              <p class="plan-price" data-i18n="home.membership.plans.flexible.price">180 €/mes</p>
+              <p data-i18n="home.membership.plans.flexible.detail">Acceso completo a todas las instalaciones del club, pagando mes a mes.</p>
+            </div>
+          </div>
+          <div class="feature-layout membership-overview">
+            <div class="feature-media membership-mini" data-scroll-animate>
+              <img src="images/membership-left.png" alt="Hamacas y sombrillas junto a la piscina de Terreno Club" data-i18n-attr="alt:home.media.membershipMiniAlt">
+            </div>
+            <div class="feature-text" data-scroll-animate>
+              <div>
+                <h4 data-i18n="home.membership.benefitsHeading">Todas las opciones incluyen:</h4>
+                <ul class="membership-highlights">
+                  <li data-i18n="home.membership.benefits.item7">Uso ilimitado del gimnasio, la sauna y la bañera de agua fría</li>
+                  <li data-i18n="home.membership.benefits.item1">Nuestra piscina exterior climatizada de agua salada</li>
+                  <li data-i18n="home.membership.benefits.item2">Uso ilimitado de las pistas de pádel sin coste adicional</li>
+                  <li data-i18n="home.membership.benefits.item3">10% de ahorro en el restaurante y el bar de piscina</li>
+                  <li data-i18n="home.membership.benefits.item5">Acceso prioritario a eventos curados y experiencias exclusivas para socios</li>
+                  <li data-i18n="home.membership.benefits.item6">Sin cuota de inscripción</li>
+                </ul>
+              </div>
+              <div>
+                <h4 data-i18n="home.membership.guests.heading">Invitados</h4>
+                <p data-i18n="home.membership.guests.intro">Las personas socias pueden traer invitados. Precio por persona y día:</p>
+                <ul>
+                  <li data-i18n="home.membership.guests.winter" data-i18n-mode="html"><strong>De noviembre a abril:</strong> 10 €</li>
+                  <li data-i18n="home.membership.guests.summer" data-i18n-mode="html"><strong>De mayo a octubre:</strong> 15 €</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="feature-layout membership-overview membership-overview--reverse">
+            <div class="feature-media membership-mini membership-fitness" data-scroll-animate>
+              <img src="images/membership-fitness.jpg" alt="Gimnasio al aire libre bajo las pistas de pádel de noche" loading="lazy" data-i18n-attr="alt:home.media.membershipFitnessAlt">
+            </div>
+            <div class="feature-text" data-scroll-animate>
+              <div class="membership-family">
+                <p data-i18n="home.membership.householdMembership" data-i18n-mode="html"><strong>Membresía familiar (967,50 €/año o 90 €/mes):</strong> Añade miembros del hogar con un 25% de descuento, con todos los beneficios incluidos. La opción mensual es un contrato de 12 meses.</p>
+                <div>
+                  <p data-i18n="home.membership.childrenHeading" data-i18n-mode="html"><strong>Menores:</strong></p>
+                  <ul>
+                    <li data-i18n="home.membership.children.age05" data-i18n-mode="html"><strong>0–5 años:</strong> Sin coste</li>
+                    <li data-i18n="home.membership.children.age613" data-i18n-mode="html"><strong>6–13 años:</strong> 430 €/año o 40 €/mes (contrato de 12 meses), o entrada como invitado por 10 €/día (de noviembre a abril) y 15 €/día (de mayo a octubre)</li>
+                    <li data-i18n="home.membership.children.age14" data-i18n-mode="html"><strong>14+ años:</strong> 645 €/año o 60 €/mes (contrato de 12 meses), o entrada como invitado por 10 €/día (de noviembre a abril) y 15 €/día (de mayo a octubre)</li>
+                  </ul>
+                </div>
+                <p data-i18n="home.membership.earlyExit">Si dejas un contrato de 12 meses antes de tiempo, pagas la mitad de tu cuota mensual por cada mes restante: 60 € (individual), 45 € (familiar), 20 € (6–13 años) o 30 € (14+ años).</p>
+              </div>
+              <p data-i18n="home.membership.closing">Es más que un club: es una comunidad. Un lugar para desconectar, compartir buenos momentos y ser parte de algo especial en el corazón de Palma. Únete a Terreno Club y siéntete como en casa desde el primer día. Contáctanos para más información.</p>
+              <div class="cta-actions">
+                <a
+                  class="cta-button cta-button--primary-inverted"
+                  href="mailto:members@terrenoclub.es?subject=Membres%C3%ADa%20Terreno%20Club&amp;body=Hola%20equipo%20de%20Terreno%20Club%2C%0A%0AMe%20interesa%20hacerme%20socio%2Fa.%0A%0AGracias%2C"
+                  data-i18n="home.membership.becomeMemberCta"
+                  data-i18n-attr="href:home.membership.becomeMemberHref"
+                >Hazte Socio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="section-media about-extra-media" data-scroll-animate aria-hidden="true">
+        <img src="images/big-membership.png" alt="Terreno Club membership" loading="lazy">
+      </figure>
+      <figure class="section-media about-extra-media" data-scroll-animate aria-hidden="true">
+        <img src="images/big-membership-second.png" alt="Terreno Club membership" loading="lazy">
+      </figure>
+    </section>
+    <section id="events">
+      <div class="content-wrap">
+        <div class="content-block feature-block" data-scroll-animate>
+          <h2 class="visually-hidden" data-i18n="home.events.heading">Eventos privados</h2>
+          <img class="feature-title" src="titles_images/titles_events_es.svg" alt="Gráfico de título de la sección Eventos" data-scroll-animate data-i18n-attr="alt:home.media.eventsGraphicAlt; src:home.media.eventsGraphicSrc">
+          <div class="feature-layout">
+            <div class="feature-media" data-scroll-animate>
+              <img src="images/events-left.jpg" alt="Mesas de la terraza y sombrillas amarillas en Terreno Club" loading="lazy" data-i18n-attr="alt:home.media.eventsTerraceAlt">
+            </div>
+            <div class="feature-text" data-scroll-animate>
+              <p data-i18n="home.events.paragraph1">Celebra con nosotros junto a la piscina: bodas y celebraciones, jornadas de empresa, eventos de pádel, pool parties y sesiones de fotos para hasta 100 personas.</p>
+              <p data-i18n="home.events.paragraph2">Reserva una parte del club para un grupo pequeño, o todo el club solo para ti. Cuéntanos la fecha, el número de invitados y tu idea, y te enviaremos una propuesta.</p>
+              <div class="cta-actions">
+                <a class="cta-button cta-button--primary-inverted" href="mailto:info@terrenoclub.es?subject=Evento%20privado%20en%20Terreno%20Club&amp;body=Fecha%3A%0AN%C3%BAmero%20de%20invitados%3A%0ATipo%20de%20evento%3A%0A" data-i18n="home.events.quoteCta" data-i18n-attr="href:home.events.quoteHref">Pedir presupuesto</a>
+                <a class="cta-button cta-button--secondary" href="assets/TERRENO-CLUB-events-dossier-es.pdf" target="_blank" rel="noopener" data-i18n="home.events.dossierCta" data-i18n-attr="href:home.events.dossierHref">Dossier de eventos (PDF)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="content-wrap">
+        <div class="content-block feature-block" data-scroll-animate>
+          <h2 class="visually-hidden">Contact</h2>
+          <img class="feature-title" src="titles_images/titles_contact_es.svg" alt="Gráfico de título de la sección Contacto" data-scroll-animate data-i18n-attr="alt:home.media.contactGraphicAlt; src:home.media.contactGraphicSrc">
+          <div class="feature-layout contact-layout">
+            <div class="feature-media contact-media" data-scroll-animate>
+              <img src="images/contact.jpeg" alt="Piscina exterior del club" loading="lazy" data-i18n-attr="alt:home.media.contactHeroAlt">
+            </div>
+            <div class="contact-content">
+              <div class="feature-text contact-card" data-scroll-animate>
+                <div class="contact-panel">
+                  <ul class="contact-methods">
+                    <li>
+                      <span class="contact-label" data-i18n="home.contact.labels.email">Correo</span>
+                      <a href="mailto:info@terrenoclub.es">info@terrenoclub.es</a>
+                    </li>
+                    <li>
+                      <span class="contact-label" data-i18n="home.contact.labels.padelEmail">Correo Pádel</span>
+                      <a href="mailto:padel@terrenoclub.es">padel@terrenoclub.es</a>
+                    </li>
+                    <li>
+                      <span class="contact-label" data-i18n="home.contact.labels.phone">Teléfono</span>
+                      <a href="tel:+34971453646">+34&nbsp;971&nbsp;45&nbsp;36&nbsp;46</a>
+                    </li>
+                    <li>
+                      <span class="contact-label" data-i18n="home.contact.labels.address">Dirección</span>
+                      <address>Avinguda Joan Miró 138 · 07015, Palma</address>
+                    </li>
+                    <li>
+                      <span class="contact-label" data-i18n="home.contact.labels.hours">Horario</span>
+                      <span data-i18n="home.contact.hours" data-i18n-mode="html">Club · Todos los días 9:00–21:00<br>Restaurante · Lun–Vie 9:30–17:00<br>Restaurante · Sáb–Dom 9:30–16:00<br>Restaurante cerrado algunos festivos</span>
+                    </li>
+                    <li class="contact-social">
+                      <span class="contact-label" data-i18n="home.contact.labels.instagram">Instagram</span>
+                      <a class="contact-social-link" href="https://www.instagram.com/terrenoclub/" target="_blank" rel="noopener">
+                        <svg fill="#494949" height="25px" width="25px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                          viewBox="-271 273 256 256" xml:space="preserve">
+                          <path d="M-64.5,273h-157c-27.3,0-49.5,22.2-49.5,49.5v52.3v104.8c0,27.3,22.2,49.5,49.5,49.5h157c27.3,0,49.5-22.2,49.5-49.5V374.7
+                            v-52.3C-15.1,295.2-37.3,273-64.5,273z M-50.3,302.5h5.7v5.6v37.8l-43.3,0.1l-0.1-43.4L-50.3,302.5z M-179.6,374.7
+                            c8.2-11.3,21.5-18.8,36.5-18.8s28.3,7.4,36.5,18.8c5.4,7.4,8.5,16.5,8.5,26.3c0,24.8-20.2,45.1-45.1,45.1s-44.9-20.3-44.9-45.1
+                            C-188.1,391.2-184.9,382.1-179.6,374.7z M-40,479.5C-40,493-51,504-64.5,504h-157c-13.5,0-24.5-11-24.5-24.5V374.7h38.2
+                            c-3.3,8.1-5.2,17-5.2,26.3c0,38.6,31.4,70,70,70c38.6,0,70-31.4,70-70c0-9.3-1.9-18.2-5.2-26.3H-40V479.5z"/>
+                        </svg>
+                        <span>@terrenoclub</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="contact-map" data-scroll-animate>
+                <p data-i18n="home.contact.description">Terreno Club se sitúa en el extremo sur del barrio de El Terreno, junto al Torrent des Mal Pas, donde se alzó el histórico Hotel California.</p>
+                <div class="map-frame">
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3076.069666962632!2d2.6202684758135053!3d39.55803667159046!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x129793fa03d2fbd3%3A0xfb7fbd5151b82a8f!2sTerreno%20Club!5e0!3m2!1sen!2ses!4v1761341797248!5m2!1sen!2ses" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-include="partials/footer.html"></div>
+  <div class="booking-modal" data-booking-modal hidden>
+    <div
+      class="booking-modal__dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="booking-modal-title"
+      data-booking-dialog
+      tabindex="-1"
+    >
+      <div class="booking-modal__header">
+        <h3 id="booking-modal-title" data-i18n="home.food.bookTableModalTitle">Reserva tu mesa</h3>
+        <button
+          type="button"
+          class="booking-modal__close"
+          data-booking-close
+          aria-label="Cerrar el modal de reservas"
+          data-i18n-attr="aria-label:home.food.bookTableCloseLabel"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="booking-modal__body">
+        <div id="hors-hydra-e399f9fa-8f39-4696-bdbd-a4327394a6e6" class="booking-modal__embed"></div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="assets/js/tabs.js"></script>
+</body>
+</html>

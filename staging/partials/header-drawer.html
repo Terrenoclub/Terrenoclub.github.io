@@ -1,0 +1,36 @@
+<header>
+  <button
+    class="menu-toggle"
+    type="button"
+    aria-expanded="false"
+    aria-controls="site-drawer"
+    data-drawer-toggle
+  >
+    <span class="menu-toggle-box" aria-hidden="true">
+      <span class="menu-toggle-bar"></span>
+      <span class="menu-toggle-bar"></span>
+      <span class="menu-toggle-bar"></span>
+    </span>
+    <span class="sr-only" data-i18n="nav.menu">Menu</span>
+  </button>
+  <div class="logo">
+    <img src="images/menu-logo.svg" alt="Terreno Club">
+  </div>
+  <div class="drawer" id="site-drawer" aria-hidden="true" data-drawer>
+    <nav aria-label="Secciones del sitio" data-i18n-attr="aria-label:nav.ariaLabel">
+      <a href="index.html#about" data-home-link data-section-target="presentacion" data-i18n="nav.links.presentacion">About</a>
+      <a href="index.html#padel" data-home-link data-i18n="nav.links.padel">Padel</a>
+      <a href="index.html#food" data-home-link data-i18n="nav.links.food">Food</a>
+      <a href="index.html#pool" data-home-link data-i18n="nav.links.swim">Pool</a>
+      <a href="index.html#wellness" data-home-link data-i18n="nav.links.wellness">Wellness</a>
+      <a href="index.html#membership" data-home-link data-i18n="nav.links.membership">Membership</a>
+      <a href="index.html#events" data-home-link data-i18n="nav.links.events">Events</a>
+      <a href="index.html#contact" data-home-link data-i18n="nav.links.contact">Contact</a>
+    </nav>
+    <div class="language-switch drawer-language" role="group" aria-label="Language" data-i18n-attr="aria-label:languageSwitchLabel">
+      <a href="./" lang="en" hreflang="en" aria-label="English" data-language-link="en">EN</a>
+      <a href="es/" lang="es" hreflang="es" aria-label="Español" data-language-link="es">ES</a>
+    </div>
+  </div>
+</header>
+<div class="drawer-overlay" data-drawer-overlay hidden></div>
