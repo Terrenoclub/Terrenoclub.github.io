@@ -27,6 +27,13 @@
     }
 
     @font-face {
+      font-family: "Futura Bold";
+      src: url("../../fonts/Futura-Bold.woff2") format("woff2");
+      font-weight: 700;
+      font-display: swap;
+    }
+
+    @font-face {
       font-family: "TerrenoClub";
       src: url("../../fonts/TerrenoClub.ttf") format("truetype");
       font-display: swap;
@@ -1440,6 +1447,7 @@ body {
     }
 
     .content-block strong {
+      font-family: "Futura Bold", "Futura", "Inter", sans-serif;
       color: var(--brown);
     }
 
@@ -2028,7 +2036,7 @@ body {
       }
 
       body.page main {
-        padding: 150px 18px 64px;
+        padding: 172px 18px 64px;
         gap: 28px;
       }
     }
