@@ -256,7 +256,7 @@
           "detail": "Contrato de 12 meses, pagado en cuotas mensuales (1.440 € en total). Si te das de baja antes, pagas 60 € por cada mes restante."
         },
         "flexible": {
-          "title": "Membresía mensual",
+          "title": "Membresía mensual, sin permanencia",
           "price": "180 €/mes",
           "detail": "Acceso completo a todas las instalaciones del club, pagando mes a mes."
         }
