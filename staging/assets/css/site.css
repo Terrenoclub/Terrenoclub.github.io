@@ -2002,6 +2002,25 @@ body {
         flex: 0 0 auto;
       }
 
+      header {
+        background: var(--ink);
+        pointer-events: auto;
+        transition: background-color 0.65s ease-in-out;
+      }
+
+      body.hero-logo-hidden header {
+        background: transparent;
+        pointer-events: none;
+      }
+
+      .contact-active .logo img {
+        filter: none;
+      }
+
+      .contact-active .menu-toggle {
+        color: var(--menu);
+      }
+
       nav {
         flex-wrap: wrap;
         gap: 12px;
@@ -2013,7 +2032,7 @@ body {
       }
 
       section {
-        scroll-margin-top: 0px;
+        scroll-margin-top: 76px;
       }
 
       .section-media .title-graphic img:not(.hero-logo) {
