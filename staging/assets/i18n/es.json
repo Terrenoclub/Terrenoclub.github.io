@@ -12,6 +12,14 @@
       "description": "Conoce cómo Terreno Club gestiona y protege tu información personal.",
       "ogTitle": "Terreno Club — Privacidad",
       "ogDescription": "Infórmate sobre el enfoque de Terreno Club respecto a la protección de datos."
+    },
+    "terms": {
+      "title": "Terreno Club — Términos y condiciones",
+      "description": "Condiciones de uso y responsabilidades de los socios e invitados de Terreno Club."
+    },
+    "rules": {
+      "title": "Terreno Club — Normas de la casa y código de conducta",
+      "description": "Normas de la casa y código de conducta para disfrutar de Terreno Club con responsabilidad."
     }
   },
   "nav": {
@@ -80,7 +88,7 @@
       "membershipGraphicAlt": "Gráfico de título de la sección Membresía",
       "membershipGraphicSrc": "titles_images/titles_membership_es.svg",
       "membershipMiniAlt": "Hamacas y sombrillas junto a la piscina de Terreno Club",
-      "membershipFitnessAlt": "Gimnasio al aire libre bajo las pistas de pádel de noche",
+      "membershipFitnessAlt": "Zona de fitness al aire libre bajo las pistas de pádel de noche",
       "contactHeroAlt": "Piscina exterior del club",
       "contactGraphicAlt": "Gráfico de título de la sección Contacto",
       "contactGraphicSrc": "titles_images/titles_contact_es.svg",
@@ -90,7 +98,7 @@
     },
     "about": {
       "paragraph1": "Bienvenido a Terreno Club, un refugio privado en el corazón del histórico barrio de El Terreno en Palma. Pensado para quienes valoran el equilibrio entre deporte, descanso y una vida social refinada, Terreno Club ofrece un escenario exclusivo donde la elegancia mediterránea se encuentra con el confort contemporáneo.",
-      "paragraph2": "Las personas socias disfrutan de pistas de pádel, una animada terraza junto a la piscina y un restaurante que combina sofisticación con una naturalidad relajada. Ya sea para un partido temprano o un almuerzo pausado, Terreno Club te invita a bajar el ritmo y saborear los mejores momentos de la vida."
+      "paragraph2": "Las personas socias disfrutan de pistas de pádel, una zona de fitness al aire libre, sauna y bañera de agua fría, una animada terraza junto a la piscina y un restaurante que combina sofisticación con una naturalidad relajada. Ya sea para un partido temprano o un almuerzo pausado, Terreno Club te invita a bajar el ritmo y saborear los mejores momentos de la vida."
     },
     "padel": {
       "heading": "Pádel",
@@ -109,7 +117,7 @@
       "menuWeekendCtaAria": "Abrir el menú de brunch de fin de semana en una nueva pestaña",
       "bookTableModalTitle": "Reserva tu mesa",
       "bookTableCloseLabel": "Cerrar el modal de reservas",
-      "hours": "<strong>Horario del restaurante</strong><br>Lun–Vie · 9:30–17:00<br>Sáb–Dom · 9:30–16:00<br>Cerrado algunos festivos"
+      "hours": "<strong>Horario del restaurante</strong><br>De noviembre a abril: Lun–Vie 9:30–17:00, Sáb–Dom 9:30–16:00<br>De mayo a octubre: todos los días 9:00–21:30<br>Cerrado algunos festivos"
     },
     "swim": {
       "heading": "Piscina",
@@ -120,13 +128,13 @@
     "wellness": {
       "heading": "Bienestar",
       "paragraph1": "Recupera cuerpo y mente en nuestra sauna y la bañera de agua fría, rodeadas de la vegetación del jardín para disfrutar del clásico contraste entre calor y frío.",
-      "paragraph2": "Bajo las pistas de pádel, nuestro gimnasio al aire libre está equipado para entrenamiento de fuerza y funcional a cualquier hora del día.",
+      "paragraph2": "Bajo las pistas de pádel, nuestra zona de fitness al aire libre está equipada para entrenamiento de fuerza y funcional a cualquier hora del día.",
       "paragraph3": "Apúntate a nuestras clases semanales de yoga y fitness, o <a href=\"https://api.whatsapp.com/send/?phone=34614927700&amp;text=Hello+PADEL+LAB%21+I+would+like+to+book+a+session+at+Terreno+Club&amp;type=phone_number&amp;app_absent=0\" target=\"_blank\" rel=\"noopener\">reserva</a> un masaje para completar tu recuperación.",
       "paragraph4": "Nuestro estudio de fisioterapia deportiva en el club está especializado en pádel. Ofrece valoración y tratamiento de lesiones, masaje deportivo y programas de fuerza y acondicionamiento, combinando terapia manual con entrenamiento específico para que sigas jugando a tu mejor nivel.",
       "physioCta": "Reserva una sesión",
       "physioMoreCta": "Más información",
       "physioMoreAria": "Abrir la web del estudio de fisioterapia en una nueva pestaña",
-      "included": "El gimnasio, la sauna y la bañera de agua fría están incluidos en todas las membresías."
+      "included": "La zona de fitness, la sauna y la bañera de agua fría están incluidas en todas las membresías."
     },
     "membership": {
       "headingShort": "Membresías",
@@ -141,15 +149,15 @@
         "item3": "10% de ahorro en el restaurante y el bar de piscina",
         "item5": "Acceso prioritario a eventos curados y experiencias exclusivas para socios",
         "item6": "Sin cuota de inscripción",
-        "item7": "Uso ilimitado del gimnasio, la sauna y la bañera de agua fría"
+        "item7": "Uso ilimitado de la zona de fitness, la sauna y la bañera de agua fría"
       },
       "pricingHeading": "Precios",
-      "householdMembership": "<strong>Membresía familiar (967,50 €/año o 90 €/mes):</strong> Añade miembros del hogar con un 25% de descuento, con todos los beneficios incluidos. La opción mensual es un contrato de 12 meses.",
+      "householdMembership": "<strong>Membresía familiar (967,50 €/año o 93,75 €/mes):</strong> Añade miembros del hogar con un 25% de descuento, con todos los beneficios incluidos. La opción mensual es un contrato de 12 meses.",
       "childrenHeading": "<strong>Menores:</strong>",
       "children": {
         "age05": "<strong>0–5 años:</strong> Sin coste",
-        "age613": "<strong>6–13 años:</strong> 430 €/año o 40 €/mes (contrato de 12 meses), o entrada como invitado por 10 €/día (de noviembre a abril) y 15 €/día (de mayo a octubre)",
-        "age14": "<strong>14+ años:</strong> 645 €/año o 60 €/mes (contrato de 12 meses), o entrada como invitado por 10 €/día (de noviembre a abril) y 15 €/día (de mayo a octubre)"
+        "age613": "<strong>6–13 años:</strong> 430 €/año o 41,67 €/mes (contrato de 12 meses), o entrada como invitado por 10 €/día (de noviembre a abril) y 15 €/día (de mayo a octubre)",
+        "age14": "<strong>14+ años:</strong> 645 €/año o 62,50 €/mes (contrato de 12 meses), o entrada como invitado por 10 €/día (de noviembre a abril) y 15 €/día (de mayo a octubre)"
       },
       "closing": "Es más que un club: es una comunidad. Un lugar para desconectar, compartir buenos momentos y ser parte de algo especial en el corazón de Palma. Únete a Terreno Club y siéntete como en casa desde el primer día. Contáctanos para más información.",
       "becomeMemberCta": "Hazte Socio",
@@ -252,8 +260,8 @@
         },
         "monthly": {
           "title": "Membresía anual, pago mensual",
-          "price": "120 €/mes",
-          "detail": "Contrato de 12 meses, pagado en cuotas mensuales (1.440 € en total). Si te das de baja antes, pagas 60 € por cada mes restante."
+          "price": "125 €/mes",
+          "detail": "Contrato de 12 meses, pagado en cuotas mensuales (1.500 € en total). Si te das de baja antes, pagas 40 € por cada mes restante."
         },
         "flexible": {
           "title": "Membresía mensual, sin permanencia",
@@ -267,7 +275,7 @@
         "winter": "<strong>De noviembre a abril:</strong> 10 €",
         "summer": "<strong>De mayo a octubre:</strong> 15 €"
       },
-      "earlyExit": "Si dejas un contrato de 12 meses antes de tiempo, pagas la mitad de tu cuota mensual por cada mes restante: 60 € (individual), 45 € (familiar), 20 € (6–13 años) o 30 € (14+ años)."
+      "earlyExit": "Si dejas un contrato de 12 meses antes de tiempo, pagas un importe fijo por cada mes restante: 40 € (individual), 30 € (familiar), 13 € (6–13 años) o 20 € (14+ años)."
     },
     "contact": {
       "subtitle": "Contacto",
@@ -281,7 +289,7 @@
         "hours": "Horario",
         "instagram": "Instagram"
       },
-      "hours": "Club · Todos los días 9:00–21:00<br>Restaurante · Lun–Vie 9:30–17:00<br>Restaurante · Sáb–Dom 9:30–16:00<br>Restaurante cerrado algunos festivos"
+      "hours": "Club · Todos los días 8:00–22:00<br>Restaurante, nov–abr · Lun–Vie 9:30–17:00, Sáb–Dom 9:30–16:00<br>Restaurante, may–oct · Todos los días 9:00–21:30<br>Restaurante cerrado algunos festivos"
     },
     "events": {
       "heading": "Eventos privados",

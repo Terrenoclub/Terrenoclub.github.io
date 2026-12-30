@@ -197,7 +197,7 @@
       }
     }
 
-    if (hasLanguageVersions()) {
+    if (hasLanguageVersions() || hasLanguageContent()) {
       document.documentElement.setAttribute('lang', lang);
     }
   }
@@ -309,9 +309,20 @@
     });
   }
 
+  function hasLanguageContent() {
+    return Boolean(document.querySelector('[data-language-content]'));
+  }
+
+  function syncLanguageContent(lang) {
+    document.querySelectorAll('[data-language-content]').forEach(function (content) {
+      content.hidden = content.getAttribute('lang') !== lang;
+    });
+  }
+
   function applyTranslations(dictionary, lang) {
     applyHeadTranslations(dictionary, lang);
     applyNodeTranslations(dictionary);
+    syncLanguageContent(lang);
     syncHomeLinks(lang);
     syncLanguageLinks(lang);
   }

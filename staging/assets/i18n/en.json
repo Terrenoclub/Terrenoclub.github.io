@@ -12,6 +12,14 @@
       "description": "Learn how Terreno Club manages and protects your personal information.",
       "ogTitle": "Terreno Club — Privacy",
       "ogDescription": "Understand Terreno Club’s approach to data protection."
+    },
+    "terms": {
+      "title": "Terreno Club — Terms & Conditions",
+      "description": "Terms of use and responsibilities for members and guests of Terreno Club."
+    },
+    "rules": {
+      "title": "Terreno Club — House Rules & Code of Conduct",
+      "description": "Comprehensive house rules and code of conduct for enjoying Terreno Club responsibly."
     }
   },
   "nav": {
@@ -80,7 +88,7 @@
       "membershipGraphicAlt": "Membership section title graphic",
       "membershipGraphicSrc": "titles_images/titles_membership_en.svg",
       "membershipMiniAlt": "Loungers and umbrellas beside the Terreno Club pool",
-      "membershipFitnessAlt": "Open-air gym beneath the padel courts at night",
+      "membershipFitnessAlt": "Open-air fitness deck beneath the padel courts at night",
       "contactHeroAlt": "Outdoor pool at Terreno Club",
       "contactGraphicAlt": "Contact section title graphic",
       "contactGraphicSrc": "titles_images/titles_contact_en.svg",
@@ -90,7 +98,7 @@
     },
     "about": {
       "paragraph1": "Welcome to Terreno Club, a private sanctuary in the heart of Palma’s historic El Terreno district. Designed for those who appreciate the balance between sport, relaxation, and refined social living, Terreno Club offers an exclusive setting where Mediterranean elegance meets contemporary comfort.",
-      "paragraph2": "Members can enjoy padel courts, a vibrant poolside terrace, and a restaurant that blends sophistication with an easy, natural charm. Whether for an early match or a leisurely lunch, Terreno Club invites you to slow down and savour life’s finer moments."
+      "paragraph2": "Members can enjoy padel courts, an open-air fitness deck, a sauna and cold plunge, a vibrant poolside terrace, and a restaurant that blends sophistication with an easy, natural charm. Whether for an early match or a leisurely lunch, Terreno Club invites you to slow down and savour life’s finer moments."
     },
     "padel": {
       "heading": "Padel",
@@ -109,7 +117,7 @@
       "menuWeekendCtaAria": "Open the weekend brunch menu PDF in a new tab",
       "bookTableModalTitle": "Book a table",
       "bookTableCloseLabel": "Close table booking modal",
-      "hours": "<strong>Restaurant hours</strong><br>Mon–Fri · 09:30–17:00<br>Sat–Sun · 09:30–16:00<br>Closed on some public holidays"
+      "hours": "<strong>Restaurant hours</strong><br>November to April: Mon–Fri 09:30–17:00, Sat–Sun 09:30–16:00<br>May to October: daily 09:00–21:30<br>Closed on some public holidays"
     },
     "swim": {
       "heading": "Pool",
@@ -120,13 +128,13 @@
     "wellness": {
       "heading": "Wellness",
       "paragraph1": "Restore body and mind in our sauna and cold plunge, tucked among the garden greenery for the classic contrast of heat and cold.",
-      "paragraph2": "Beneath the padel courts, our open-air gym is equipped for strength and functional training at any time of day.",
+      "paragraph2": "Beneath the padel courts, our open-air fitness deck is equipped for strength and functional training at any time of day.",
       "paragraph3": "Join our yoga and fitness classes throughout the week, or <a href=\"https://api.whatsapp.com/send/?phone=34614927700&amp;text=Hello+PADEL+LAB%21+I+would+like+to+book+a+session+at+Terreno+Club&amp;type=phone_number&amp;app_absent=0\" target=\"_blank\" rel=\"noopener\">book</a> a massage to complete your recovery.",
       "paragraph4": "Our on-site sports physiotherapy studio specialises in padel. It offers injury assessment and treatment, sport massage, and strength and conditioning programmes, combining hands-on therapy with targeted training to keep you playing at your best.",
       "physioCta": "Book a session",
       "physioMoreCta": "Learn more",
       "physioMoreAria": "Open the physiotherapy studio website in a new tab",
-      "included": "Gym, sauna and cold plunge are included in every membership."
+      "included": "Fitness deck, sauna and cold plunge are included in every membership."
     },
     "membership": {
       "headingShort": "Memberships",
@@ -141,15 +149,15 @@
         "item3": "10% savings at the restaurant and poolside bar",
         "item5": "Priority access to curated events and exclusive member experiences",
         "item6": "No joining fee",
-        "item7": "Unlimited use of the gym, sauna and cold plunge"
+        "item7": "Unlimited use of the fitness deck, sauna and cold plunge"
       },
       "pricingHeading": "Pricing",
-      "householdMembership": "<strong>Household Membership (967.50 €/year or 90 €/month):</strong> Add household members at a 25% reduced rate, with full benefits included. The monthly option is a 12-month contract.",
+      "householdMembership": "<strong>Household Membership (967.50 €/year or 93.75 €/month):</strong> Add household members at a 25% reduced rate, with full benefits included. The monthly option is a 12-month contract.",
       "childrenHeading": "<strong>Children:</strong>",
       "children": {
         "age05": "<strong>0–5 years:</strong> Complimentary",
-        "age613": "<strong>6–13 years:</strong> 430 €/year or 40 €/month (12-month contract), or guest access at 10 €/day (November to April) and 15 €/day (May to October)",
-        "age14": "<strong>14+ years:</strong> 645 €/year or 60 €/month (12-month contract), or guest access at 10 €/day (November to April) and 15 €/day (May to October)"
+        "age613": "<strong>6–13 years:</strong> 430 €/year or 41.67 €/month (12-month contract), or guest access at 10 €/day (November to April) and 15 €/day (May to October)",
+        "age14": "<strong>14+ years:</strong> 645 €/year or 62.50 €/month (12-month contract), or guest access at 10 €/day (November to April) and 15 €/day (May to October)"
       },
       "closing": "It's more than just a club — it's a community. A place to unwind, share good moments, and be part of something special in the heart of Palma. Join Terreno Club and feel at home from the very first day. Please contact us for more information.",
       "becomeMemberCta": "Become a Member",
@@ -252,8 +260,8 @@
         },
         "monthly": {
           "title": "Annual Membership, paid monthly",
-          "price": "120 €/month",
-          "detail": "12-month contract, paid in monthly instalments (1,440 € in total). If you leave early, you pay 60 € for each remaining month."
+          "price": "125 €/month",
+          "detail": "12-month contract, paid in monthly instalments (1,500 € in total). If you leave early, you pay 40 € for each remaining month."
         },
         "flexible": {
           "title": "Monthly Membership, no commitment",
@@ -267,7 +275,7 @@
         "winter": "<strong>November to April:</strong> 10 €",
         "summer": "<strong>May to October:</strong> 15 €"
       },
-      "earlyExit": "If you leave a 12-month contract early, you pay half of your monthly fee for each remaining month: 60 € (individual), 45 € (household), 20 € (6–13 years) or 30 € (14+ years)."
+      "earlyExit": "If you leave a 12-month contract early, you pay a fixed amount for each remaining month: 40 € (individual), 30 € (household), 13 € (6–13 years) or 20 € (14+ years)."
     },
     "contact": {
       "subtitle": "Contact",
@@ -281,7 +289,7 @@
         "hours": "Hours",
         "instagram": "Instagram"
       },
-      "hours": "Club · Daily 09:00–21:00<br>Restaurant · Mon–Fri 09:30–17:00<br>Restaurant · Sat–Sun 09:30–16:00<br>Restaurant closed on some public holidays"
+      "hours": "Club · Daily 08:00–22:00<br>Restaurant, Nov–Apr · Mon–Fri 09:30–17:00, Sat–Sun 09:30–16:00<br>Restaurant, May–Oct · Daily 09:00–21:30<br>Restaurant closed on some public holidays"
     },
     "events": {
       "heading": "Private events",
