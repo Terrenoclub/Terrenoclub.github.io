@@ -20,6 +20,10 @@
     "rules": {
       "title": "Terreno Club — Normas de la casa y código de conducta",
       "description": "Normas de la casa y código de conducta para disfrutar de Terreno Club con responsabilidad."
+    },
+    "legal": {
+      "title": "Terreno Club — Aviso legal",
+      "description": "Información legal sobre el titular y el uso del sitio web de Terreno Club."
     }
   },
   "nav": {
@@ -47,6 +51,7 @@
       "ariaLabel": "Galería de Instagram de Terreno Club"
     },
     "links": {
+      "legal": "Aviso legal",
       "terms": "Términos",
       "privacy": "Privacidad",
       "rules": "Normas",

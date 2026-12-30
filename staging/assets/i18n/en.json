@@ -20,6 +20,10 @@
     "rules": {
       "title": "Terreno Club — House Rules & Code of Conduct",
       "description": "Comprehensive house rules and code of conduct for enjoying Terreno Club responsibly."
+    },
+    "legal": {
+      "title": "Terreno Club — Legal Notice",
+      "description": "Legal information about the owner and use of the Terreno Club website."
     }
   },
   "nav": {
@@ -47,6 +51,7 @@
       "ariaLabel": "Terreno Club Instagram gallery"
     },
     "links": {
+      "legal": "Legal Notice",
       "terms": "Terms",
       "privacy": "Privacy",
       "rules": "House Rules",
